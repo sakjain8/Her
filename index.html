@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>💕 A Special Puzzle Adventure 💕</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Poppins:wght@300;400;600&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <div class="container">
+        <header>
+            <h1>🧩 Solve the Puzzle ✨</h1>
+            <p class="subtitle">Arrange the pieces to reveal a surprise!</p>
+        </header>
+
+        <div class="stats-container">
+            <div class="stat">
+                <span class="stat-label">Moves</span>
+                <span class="stat-value" id="moveCount">0</span>
+            </div>
+            <div class="stat">
+                <span class="stat-label">Time</span>
+                <span class="stat-value" id="timer">0:00</span>
+            </div>
+        </div>
+
+        <div class="puzzle-wrapper">
+            <div class="puzzle-container" id="puzzleContainer">
+                <!-- Puzzle pieces will be generated here -->
+            </div>
+        </div>
+
+        <div class="controls">
+            <button class="btn-shuffle" id="shuffleBtn">🔄 Reset Puzzle</button>
+            <button class="btn-hint" id="hintBtn">💡 Show Hint</button>
+        </div>
+
+        <div class="hint">
+            <span>💡 Tip: Click on a piece next to the empty space to move it!</span>
+        </div>
+    </div>
+
+    <!-- Hint Modal -->
+    <div class="hint-overlay" id="hintOverlay">
+        <div class="hint-modal">
+            <img src="valentine.jpeg" alt="Hint Image" class="hint-image">
+            <button class="btn-close-hint" id="closeHint">Got it! ✨</button>
+        </div>
+    </div>
+
+    <!-- Completion Modal -->
+    <div class="modal-overlay" id="modalOverlay">
+        <div class="modal">
+            <div class="hearts-animation">
+                <span class="heart">💕</span>
+                <span class="heart">💖</span>
+                <span class="heart">💗</span>
+                <span class="heart">💝</span>
+                <span class="heart">💘</span>
+            </div>
+            <h2 class="modal-title">✨ You Did It! ✨</h2>
+            <div class="revealed-image">
+                <img src="valentine.jpeg" alt="Valentine Image" class="final-image">
+            </div>
+            <p class="modal-question">Will you be my Valentine's?</p>
+            <div class="modal-buttons">
+                <button class="btn-yes" id="btnYes">💕 Yes! 💕</button>
+                <button class="btn-no" id="btnNo">Maybe Later...</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Yes Response Modal -->
+    <div class="celebration-overlay" id="celebrationOverlay">
+        <div class="celebration-content">
+            <div class="fireworks"></div>
+            <h1 class="celebration-title">🎉 YAY! 🎉</h1>
+            <p class="celebration-text">You've made me the happiest person! 💖</p>
+            <div class="floating-hearts" id="floatingHearts"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
